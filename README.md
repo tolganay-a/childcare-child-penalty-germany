@@ -13,10 +13,16 @@
 In Germany, motherhood still changes women's careers far more than fatherhood changes men's. Most German mothers *do* work, but many of them work part-time, often for years. Fewer hours today mean lower earnings, slower promotion and smaller pensions tomorrow. Over a working life, this gap in hours becomes a gap in careers.
 
 Germany has invested heavily in childcare to close this gap. This project asks whether that has been enough, using the Nordic countries as a benchmark.
+## Why childcare? What the evidence says
 
-**Tolganay Aitkali** · M.Sc. International Economics and Economic Policy, Goethe University Frankfurt
-**Tools:** Python (pandas, matplotlib) · Google Colab · OECD Family Database
+Childcare is the family policy with the strongest evidence base for supporting mothers' employment, which is why it is the starting point of this project. But the evidence also shows its limits.
 
+- **A cross-country motivation.** Among family policies in OECD countries, childcare spending is the only indicator significantly and positively correlated with female employment (Olivetti & Petrongolo, 2017). This is a raw correlation, so it motivates the question rather than answering it.
+- **Causal evidence from Germany.** Using the regional roll-out of childcare for under-3s, Müller & Wrohlich (2020) find that one additional percentage point of childcare slots raises mothers' labour-market participation by about 0.2 percentage points, mainly through part-time jobs of 20–35 hours per week. Duletzki & Lim (2026) find that a 20-point rise in childcare coverage lowers mothers' earnings penalty by about 4.5 points.
+- **Evidence from Norway.** A year of publicly provided childcare reduces child penalties by about 23% during the years of use, while paternity leave shows no effect (Statistics Norway, Discussion Paper No. 983).
+- **But childcare is not enough on its own.** In Austria, decades of expanding parental leave and childcare did little to close gender gaps (Kleven et al., 2020). In Germany, childcare mainly brings mothers into *part-time* work, and joint taxation of couples makes longer hours less rewarding for the second earner (Bach et al., 2020).
+
+This is why this project asks not only *whether* childcare matters, but *what limits its effect on mothers' hours*.
 ---
 
 ## Key takeaways
@@ -40,6 +46,14 @@ The *child penalty* is the drop in women's earnings and employment after the bir
 | **Sample** | Mothers aged 25–54 with at least one child aged 0–14; children aged 0–2 in childcare |
 | **Period** | 2005–2024 (depending on data availability) |
 | **Method** | Descriptive analysis: time trends, cross-country comparison, and a simple correlation across 27 OECD/EU countries |
+
+### Why compare with the Nordic countries?
+
+Denmark, Sweden and Finland are the standard benchmark for "dual-earner" family policy. Childcare is universal, heavily subsidised and mostly full-day, and couples are taxed individually, so a second earner's extra income is not taxed at the partner's higher marginal rate. Their child penalties are also much smaller: about 14% in employment in Denmark vs about 41% in Germany (Kleven, Landais & Leite-Mariante, 2025).
+
+Comparing with them shows what German mothers' working hours *could* look like under a different policy mix. Finland is especially useful: its childcare enrolment for under-3s is similar to Germany's, yet its mothers' full-time employment rate is far higher.
+
+*Caveat: the Nordic countries also differ from Germany in social norms, labour markets and public-sector employment, so this is a benchmark, not a causal comparison.*
 
 Raw files are in [`/data`](data), the full analysis is in [`analysis.ipynb`](analysis.ipynb), and all charts are in [`/figures`](figures).
 
@@ -105,9 +119,15 @@ The goal is to move from description towards a more careful assessment of which 
 | **Period** | 2005–2024 (depending on data availability) |
 | **Method** | Descriptive analysis: time trends, cross-country comparison, and a simple correlation across 27 OECD/EU countries |
 
-Raw files are in [`/data`](data), the full analysis is in [`analysis.ipynb`](analysis.ipynb), and all charts are in [`/figures`](figures).
+## References
+
+- Bach, S., Fischer, B., Haan, P., Wrohlich, K. (2020). Reform Proposal for Marriage Taxation in Germany: De Facto Income Splitting with a Low Transferable Amount. *DIW Weekly Report* 10(41/42), 423–432. [doi:10.18723/diw_dwr:2020-41-1](https://doi.org/10.18723/diw_dwr:2020-41-1)
+- Duletzki, L.-M., Lim, N. (2026). Can early public childcare reduce child penalties? *Journal of Public Economics* 258, 105651.
+- Kleven, H., Landais, C., Leite-Mariante, G. (2025). The Child Penalty Atlas. *Review of Economic Studies* 92(5), 3174–3207. [doi:10.1093/restud/rdae104](https://doi.org/10.1093/restud/rdae104)
+- Kleven, H., Landais, C., Posch, J., Steinhauer, A., Zweimüller, J. (2020). Do Family Policies Reduce Gender Inequality? Evidence from 60 Years of Policy Experimentation. *NBER Working Paper* 28082. [Link](https://www.nber.org/system/files/working_papers/w28082/w28082.pdf)
+- Müller, K.-U., Wrohlich, K. (2020). Does subsidized care for toddlers increase maternal labor supply? Evidence from a large-scale expansion of early childcare. *Labour Economics* 62, 101776. [doi:10.1016/j.labeco.2019.101776](https://doi.org/10.1016/j.labeco.2019.101776)
+- Olivetti, C., Petrongolo, B. (2017). The Economic Consequences of Family Policies: Lessons from a Century of Legislation in High-Income Countries. *Journal of Economic Perspectives* 31(1), 205–230. [doi:10.1257/jep.31.1.205](https://doi.org/10.1257/jep.31.1.205)
+- Statistics Norway (n.d.). Can the child penalty be reduced? Evaluating multiple policy interventions. *Discussion Paper* No. 983. [Link](https://ssb.no/en/befolkning/barn-familier-og-husholdninger/artikler/can-the-child-penalty-be-reduced)
 
 
----
-*Data: OECD Family Database (accessed November 2026). Feedback and suggestions are welcome.*
 
