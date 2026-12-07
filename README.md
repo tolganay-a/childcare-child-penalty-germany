@@ -10,7 +10,8 @@
 
 In Germany, motherhood still changes women's careers far more than fatherhood changes men's. Most German mothers *do* work, but many of them work part-time, often for years. Fewer hours today mean lower earnings, slower promotion and smaller pensions tomorrow. Over a working life, this gap in hours becomes a gap in careers.
 
-Germany has invested heavily in childcare to close this gap. This project asks whether that has been enough, using the Nordic countries as a benchmark.
+Germany has invested heavily in childcare to close this gap. This project asks whether that has been enough, using the Nordic countries as a benchmark. Next paragraphs will explain why the project compares these countries.
+
 ---
 
 ## Key takeaways
