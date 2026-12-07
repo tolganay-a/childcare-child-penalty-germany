@@ -27,7 +27,7 @@ Germany has invested heavily in childcare to close this gap. This project asks w
 > **How far can childcare expansion still reduce Germany's child penalty, and what else may be holding mothers' working hours back?**
 The *child penalty* is the drop in women's earnings and employment after the birth of a child, and one of the main drivers of the gender gap in careers and pay. This project looks at one of its key channels: **mothers' working hours**.
 >
-> ## Why childcare? What the evidence says
+## Why childcare? What the evidence says
 
 Childcare is the family policy with the strongest evidence base for supporting mothers' employment, which is why it is the starting point of this project. But the evidence also shows its limits.
 
