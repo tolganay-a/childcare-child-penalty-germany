@@ -8,21 +8,9 @@
 
 ---
 
-## Why this matters
-
 In Germany, motherhood still changes women's careers far more than fatherhood changes men's. Most German mothers *do* work, but many of them work part-time, often for years. Fewer hours today mean lower earnings, slower promotion and smaller pensions tomorrow. Over a working life, this gap in hours becomes a gap in careers.
 
 Germany has invested heavily in childcare to close this gap. This project asks whether that has been enough, using the Nordic countries as a benchmark.
-## Why childcare? What the evidence says
-
-Childcare is the family policy with the strongest evidence base for supporting mothers' employment, which is why it is the starting point of this project. But the evidence also shows its limits.
-
-- **A cross-country motivation.** Among family policies in OECD countries, childcare spending is the only indicator significantly and positively correlated with female employment (Olivetti & Petrongolo, 2017). This is a raw correlation, so it motivates the question rather than answering it.
-- **Causal evidence from Germany.** Using the regional roll-out of childcare for under-3s, Müller & Wrohlich (2020) find that one additional percentage point of childcare slots raises mothers' labour-market participation by about 0.2 percentage points, mainly through part-time jobs of 20–35 hours per week. Duletzki & Lim (2026) find that a 20-point rise in childcare coverage lowers mothers' earnings penalty by about 4.5 points.
-- **Evidence from Norway.** A year of publicly provided childcare reduces child penalties by about 23% during the years of use, while paternity leave shows no effect (Statistics Norway, Discussion Paper No. 983).
-- **But childcare is not enough on its own.** In Austria, decades of expanding parental leave and childcare did little to close gender gaps (Kleven et al., 2020). In Germany, childcare mainly brings mothers into *part-time* work, and joint taxation of couples makes longer hours less rewarding for the second earner (Bach et al., 2020).
-
-This is why this project asks not only *whether* childcare matters, but *what limits its effect on mothers' hours*.
 ---
 
 ## Key takeaways
@@ -38,6 +26,17 @@ This is why this project asks not only *whether* childcare matters, but *what li
 > **How far can childcare expansion still reduce Germany's child penalty, and what else may be holding mothers' working hours back?**
 The *child penalty* is the drop in women's earnings and employment after the birth of a child, and one of the main drivers of the gender gap in careers and pay. This project looks at one of its key channels: **mothers' working hours**.
 >
+> ## Why childcare? What the evidence says
+
+Childcare is the family policy with the strongest evidence base for supporting mothers' employment, which is why it is the starting point of this project. But the evidence also shows its limits.
+
+- **A cross-country motivation.** Among family policies in OECD countries, childcare spending is the only indicator significantly and positively correlated with female employment (Olivetti & Petrongolo, 2017). This is a raw correlation, so it motivates the question rather than answering it.
+- **Causal evidence from Germany.** Using the regional roll-out of childcare for under-3s, Müller & Wrohlich (2020) find that one additional percentage point of childcare slots raises mothers' labour-market participation by about 0.2 percentage points, mainly through part-time jobs of 20–35 hours per week. Duletzki & Lim (2026) find that a 20-point rise in childcare coverage lowers mothers' earnings penalty by about 4.5 points.
+- **Evidence from Norway.** A year of publicly provided childcare reduces child penalties by about 23% during the years of use, while paternity leave shows no effect (Statistics Norway, Discussion Paper No. 983).
+- **But childcare is not enough on its own.** In Austria, decades of expanding parental leave and childcare did little to close gender gaps (Kleven et al., 2020). In Germany, childcare mainly brings mothers into *part-time* work, and joint taxation of couples makes longer hours less rewarding for the second earner (Bach et al., 2020).
+
+This is why this project asks not only *whether* childcare matters, but *what limits its effect on mothers' hours*.
+
 ## Data and method
 
 | | |
